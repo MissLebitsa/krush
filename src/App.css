@@ -36,3 +36,20 @@
     transform: rotate(360deg);
   }
 }
+
+:root {
+  --header-height: 64px; /* fallback */
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #222;
+  z-index: 1000;
+}
+
+.page-content {
+  padding-top: var(--header-height);
+}
